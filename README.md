@@ -132,4 +132,4 @@ The interactive dashboard needs Power BI Desktop. The screenshots above show all
 
 ## Author
 
-Shirin Aghaei. Background in supply chain operations; focus on supply chain analytics and procurement analytics.
+Shirin Aghaei. Data analyst with SQL, Python, Excel and Power BI skills; MA, University of York.
