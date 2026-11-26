@@ -1,4 +1,4 @@
-# Retail Demand and Inventory Analytics (SQL Server, Python, Excel, Power BI)
+# UK Retail Sales Analytics (SQL Server, Python, Excel, Power BI)
 
 An end-to-end analysis of UK online retail sales: from cleaned transaction data to a SQL Server model, ABC-XYZ product classification, a demand forecast evaluated on an independent test period, an inventory policy model in Excel, and a three-page Power BI dashboard.
 
